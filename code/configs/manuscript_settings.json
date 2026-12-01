@@ -1,0 +1,85 @@
+{
+  "status": "Manuscript transcription only; not an executable training configuration. Null means not supplied.",
+  "manuscript_sections": [
+    "2.1",
+    "2.2",
+    "2.3",
+    "2.4",
+    "2.5",
+    "2.6"
+  ],
+  "model": {
+    "encoder_layers": 8,
+    "decoder_layers": 8,
+    "hidden_dim": 512,
+    "feed_forward_dim": 1024,
+    "decoder_heads": 16,
+    "gat_heads_primary": 1,
+    "fusion_heads": 4,
+    "fusion_hidden_dim": 256,
+    "fusion_query": "GAT nodes",
+    "fusion_key_value": "Transformer sequence",
+    "pooling": "sum over nodes",
+    "latent_dim": null,
+    "sequence_encoder_heads": null,
+    "dropout": null,
+    "max_smiles_length": null,
+    "tokenizer": null
+  },
+  "pocket": {
+    "structure_reported": "7VSI",
+    "ligand_reported": "empagliflozin",
+    "radius_angstrom": 20,
+    "approx_residue_count": 45,
+    "esm2_dim": 1280,
+    "esm2_checkpoint": null,
+    "geometry_rbf_dim": 64,
+    "rbf_parameters": null,
+    "pooling": "mean",
+    "condition_dim": 256,
+    "condition_injection": "concatenate z and c before decoding",
+    "residue_ids": null,
+    "projection_weights": null
+  },
+  "training": {
+    "optimizer": "Adam",
+    "weight_decay": 1e-06,
+    "pretrain": {
+      "dataset": "MOSES",
+      "epochs": 100,
+      "learning_rate": 0.0003,
+      "beta_schedule": "monotonic",
+      "beta_range": [
+        5e-05,
+        0.0001
+      ]
+    },
+    "finetune": {
+      "dataset": "ChEMBL 33 human SGLT2",
+      "epochs": 50,
+      "learning_rate": 1e-05,
+      "beta_schedule": "cyclical",
+      "cycle_definition": null
+    },
+    "selected_benchmark_label": "1H/4C",
+    "batch_size": null,
+    "seeds": null,
+    "affinity_weight": 0.1,
+    "drug_likeness_weight": 0.05,
+    "affinity_method": "RF QSAR rescoring as described in final manuscript, not differentiable through sampled SMILES",
+    "pharmacophore_reward_weight_eta": null,
+    "hardware_reported": "NVIDIA A100 80 GB",
+    "pretrain_hours_approx": 72,
+    "finetune_hours_approx": 8
+  },
+  "evaluation": {
+    "sample_count_reported": 30000,
+    "docking_tool": "AutoDock Vina",
+    "sglt2_structure_reported": "7VSI",
+    "sglt1_structure_reported": "7WMV",
+    "vina_version": null,
+    "docking_box": null,
+    "exhaustiveness": null,
+    "pubchem_similarity_threshold": null
+  }
+}

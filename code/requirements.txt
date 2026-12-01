@@ -1,0 +1,4 @@
+# New implementation; tested locally on Python 3.13 CPU, not historical environment.
+torch==2.10.0
+rdkit==2025.9.4
+numpy==2.3.5

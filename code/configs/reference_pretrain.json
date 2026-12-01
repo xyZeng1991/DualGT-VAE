@@ -1,0 +1,27 @@
+{
+  "status": "New reference implementation; unknown manuscript settings are explicit new choices",
+  "stage": "pretrain",
+  "model": {
+    "hidden": 512,
+    "ff": 1024,
+    "layers": 8,
+    "seq_heads": 8,
+    "dec_heads": 16,
+    "gat_heads": 1,
+    "fusion": 256,
+    "fusion_heads": 4,
+    "latent": 128,
+    "condition": 256,
+    "max_len": 160,
+    "dropout": 0.1
+  },
+  "seed": 42,
+  "batch_size": 32,
+  "epochs": 100,
+  "lr": 0.0003,
+  "weight_decay": 1e-06,
+  "beta_min": 5e-05,
+  "beta_max": 0.0001,
+  "schedule": "monotonic",
+  "cycles": 4
+}
