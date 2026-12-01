@@ -185,13 +185,13 @@ The manuscript's docking and pharmacophore findings support computational candid
 
 ## 8. Authors and contact
 
-Research authors and corresponding author: see the accompanying manuscript. Verified names, affiliations, and contact details are not provided in this repository version.
+Research authors and corresponding author: Xianyang Zeng , Xi Zhao. zhaoxi@jlu.edu.cn.
 
 ## 9. Citation
 
 When using this repository, cite the accompanying manuscript and identify the exact repository commit or release used for the reference implementation.
 
-> A Transformer-Graph Attention Variational Autoencoder for the De Novo Design of SGLT2 Inhibitors.
+> Transformer-Graph Attention Variational Autoencoder for the De Novo Design of SGLT2 Inhibitors.
 
 The author list, publication year, venue, and DOI should be taken from the final bibliographic record when available. Please also acknowledge the relevant upstream resources, including [MOSES](https://github.com/molecularsets/moses), [ChEMBL](https://www.ebi.ac.uk/chembl/), the [RCSB Protein Data Bank](https://www.rcsb.org/), and [ESM](https://github.com/facebookresearch/esm), as applicable.
 
